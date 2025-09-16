@@ -1,0 +1,124 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "Realisations",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "userID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "date",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "Cadeaux",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "creatorUID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "Type",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "bonus",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "Coeurs",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "NomDuCadeau",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "Realisations",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "CadeauRef",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "date",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "Cadeaux",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "creatorUID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "bonus",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "Type",
+          "order": "DESCENDING"
+        },
+        {
+          "fieldPath": "Coeurs",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "NomDuCadeau",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "Realisations",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "userID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "date",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "Cadeaux",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "creatorUID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "NomDuCadeau",
+          "order": "ASCENDING"
+        }
+      ]
+    }
+  ],
+  "fieldOverrides": [
+    {
+      "collectionGroup": "fcm_tokens",
+      "fieldPath": "fcm_token",
+      "indexes": [
+        {
+          "order": "ASCENDING",
+          "queryScope": "COLLECTION_GROUP"
+        }
+      ]
+    }
+  ]
+}

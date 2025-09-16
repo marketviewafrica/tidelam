@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "683589388182",
+    "project_id": "tidelam-81721",
+    "storage_bucket": "tidelam-81721.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:683589388182:android:553d95172d48d8db03bfb7",
+        "android_client_info": {
+          "package_name": "com.mycompany.tidelam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "683589388182-tp67j0g6hqh3if8r90erh6ju309jtoei.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.tidelam",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "683589388182-o389ijhad4js15g48apla4pr0il9283r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnAgatReIYVrg1XnQ63wSf4qPDCQi-9pA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "683589388182-o389ijhad4js15g48apla4pr0il9283r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "683589388182-lof30i2j1kt5odeduq8k3355kfq5f8kg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.tidelam"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
